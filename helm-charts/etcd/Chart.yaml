@@ -1,8 +1,8 @@
 apiVersion: v2
 name: etcd
 description: A custom etcd Helm chart using upstream etcd images
-version: 1.5.1
-appVersion: "3.7.2"
+version: 1.5.2
+appVersion: "3.7.4"
 type: application
 
 keywords:
