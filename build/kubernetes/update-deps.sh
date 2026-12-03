@@ -37,6 +37,7 @@ PACKAGES=(
 # docker/distribution was renamed to github.com/distribution/reference;
 # we pin to the last v2 tag that contains the CVE-2023-2253 fix.
 PINNED_PACKAGES=(
+  "go.etcd.io/etcd/client/pkg/v3@v3.5.33"
   "google.golang.org/grpc@v1.83.2"
   "github.com/docker/distribution@v2.8.3+incompatible"
   "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp@v0.44.0"
