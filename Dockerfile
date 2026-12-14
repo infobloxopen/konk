@@ -23,7 +23,7 @@ RUN git clone --depth 1 --branch v1.42.0 https://github.com/operator-framework/o
            github.com/containerd/containerd@v1.7.36 \
            github.com/klauspost/compress@v1.20.2 \
            helm.sh/helm/v3@v3.20.2 \
-           oras.land/oras-go/v2@v2.6.2 \
+           oras.land/oras-go/v2@v2.6.4 \
            github.com/google/cel-go@v0.29.0 && \
     go mod tidy && \
     make build/helm-operator
